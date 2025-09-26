@@ -1,0 +1,11 @@
+C:\Users\NeAdAppTar\source\repos\Tweaker\bin\Debug\Tweaker.exe.config
+C:\Users\NeAdAppTar\source\repos\Tweaker\bin\Debug\Tweaker.exe
+C:\Users\NeAdAppTar\source\repos\Tweaker\bin\Debug\Tweaker.pdb
+C:\Users\NeAdAppTar\source\repos\Tweaker\obj\Debug\Tweaker.csproj.AssemblyReference.cache
+C:\Users\NeAdAppTar\source\repos\Tweaker\obj\Debug\Tweaker.Form1.resources
+C:\Users\NeAdAppTar\source\repos\Tweaker\obj\Debug\Tweaker.Properties.Resources.resources
+C:\Users\NeAdAppTar\source\repos\Tweaker\obj\Debug\Tweaker.csproj.GenerateResource.cache
+C:\Users\NeAdAppTar\source\repos\Tweaker\obj\Debug\Tweaker.csproj.CoreCompileInputs.cache
+C:\Users\NeAdAppTar\source\repos\Tweaker\obj\Debug\Tweaker.exe
+C:\Users\NeAdAppTar\source\repos\Tweaker\obj\Debug\Tweaker.pdb
+C:\Users\NeAdAppTar\source\repos\Tweaker\obj\Debug\Tweaker.exe.config
